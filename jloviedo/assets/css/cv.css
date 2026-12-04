@@ -1,0 +1,43 @@
+/* Curriculum vitae: an A4 sheet on screen and the source of the PDF in print. */
+.cv-actions { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin: 28px 0 0; }
+.sheet { background: #fff; color: #1c2622; max-width: 210mm; margin: 28px auto 80px; padding: 18mm 17mm 16mm; box-shadow: var(--shadow-lg); border-radius: 4px; font-size: 9.6pt; line-height: 1.45; }
+.sheet a { color: #1d5f7d; text-decoration: none; }
+.cv-top { display: grid; grid-template-columns: 1fr auto; gap: 8mm; align-items: center; padding-bottom: 5mm; border-bottom: 2.4pt solid #2f5d45; }
+.cv-top h1 { font-size: 25pt; margin: 0 0 1mm; font-weight: 520; color: #1c2622; letter-spacing: -.01em; }
+.cv-top .pos { font-size: 11pt; color: #2f5d45; font-weight: 600; margin-bottom: 2mm; }
+.cv-top .contact { font-size: 8.6pt; color: #4a5550; display: flex; flex-wrap: wrap; gap: 1mm 5mm; }
+.cv-top img { width: 30mm; height: 30mm; border-radius: 50%; object-fit: cover; object-position: 40% 25%; border: 1.5pt solid #c4862f; }
+.cv-strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3mm; margin: 5mm 0 1mm; }
+.cv-strip div { background: #f3eee3; border-radius: 2mm; padding: 2.5mm 3mm; }
+.cv-strip b { display: block; font-family: var(--serif); font-size: 15pt; color: #2f5d45; font-weight: 520; line-height: 1.1; }
+.cv-strip span { font-size: 7.4pt; color: #4a5550; line-height: 1.25; display: block; }
+.sheet h2 { font-family: var(--sans); font-size: 9.2pt; text-transform: uppercase; letter-spacing: .16em; color: #b5762a; font-weight: 700; margin: 6mm 0 2.5mm; padding-bottom: 1.2mm; border-bottom: .6pt solid #ddd4c3; break-after: avoid; }
+.sheet p { margin: 0 0 2mm; text-align: justify; hyphens: auto; }
+.cv-row { display: grid; grid-template-columns: 27mm 1fr; gap: 4mm; margin-bottom: 2mm; break-inside: avoid; }
+.cv-row .d { color: #6f7873; font-variant-numeric: tabular-nums; font-size: 8.8pt; }
+.cv-row b { font-weight: 650; }
+.cv-row .sub { color: #4a5550; }
+.cv-proj { break-inside: avoid; margin-bottom: 2.4mm; display: grid; grid-template-columns: 27mm 1fr; gap: 4mm; }
+.cv-proj .r { display: inline-block; font-size: 7pt; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: .3mm 1.6mm; border-radius: 1mm; margin-left: 1.5mm; vertical-align: 1px; }
+.cv-proj .r.pi { background: #f5e6cc; color: #7a4f17; }
+.cv-proj .r.pa { background: #dcebf2; color: #1d5f7d; }
+.cv-pubs { counter-reset: pub; list-style: none; padding: 0; margin: 0; }
+.cv-pubs li { counter-increment: pub; position: relative; padding-left: 9mm; margin-bottom: 1.3mm; break-inside: avoid; font-size: 9pt; line-height: 1.4; }
+.cv-pubs li::before { content: counter(pub) "."; position: absolute; left: 0; width: 7mm; text-align: right; color: #6f7873; font-variant-numeric: tabular-nums; }
+.cv-pubs li.sel::after { content: "★"; position: absolute; left: -1mm; top: 0; color: #c4862f; font-size: 8pt; }
+.cv-pubs .ti { font-weight: 600; }
+.cv-pubs .ci { color: #6f7873; white-space: nowrap; }
+.cv-two { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+.cv-foot { margin-top: 7mm; padding-top: 2mm; border-top: .6pt solid #ddd4c3; font-size: 7.4pt; color: #6f7873; }
+.kw { display: inline-block; background: #eef4f0; color: #2f5d45; border-radius: 1mm; padding: .3mm 1.8mm; margin: 0 1mm 1mm 0; font-size: 8pt; }
+
+@page { size: A4; margin: 14mm 15mm 15mm;
+  @bottom-left { content: "José Luis Oviedo · CV"; font: 7.5pt Inter, sans-serif; color: #6f7873; }
+  @bottom-right { content: counter(page) " / " counter(pages); font: 7.5pt Inter, sans-serif; color: #6f7873; }
+}
+@media print {
+  html, body { background: #fff !important; }
+  .site-header, .site-footer, .cv-intro, .skip, .toast { display: none !important; }
+  .sheet { box-shadow: none; margin: 0; padding: 0; max-width: none; border-radius: 0; }
+  main { padding: 0 !important; }
+}
