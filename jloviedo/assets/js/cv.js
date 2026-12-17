@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", function () {
   function render() {
     var es = JLO.lang() === "es", L = function (en, sp) { return es ? sp : en; }, M = METRICS;
     var h = "";
-    h += '<div class="cv-top"><div><h1>José Luis Oviedo Pro</h1><div class="pos">' +
+    h += '<div class="cv-top"><div><h1>José L. Oviedo Pro</h1><div class="pos">' +
       L("Research Scientist (Investigador Científico), Spanish National Research Council (CSIC)", "Investigador Científico de OPI, Consejo Superior de Investigaciones Científicas (CSIC)") + "<br>" +
       "Instituto de Ciencias Marinas de Andalucía (ICMAN)</div>" +
       '<div class="contact"><span>' + PROFILE.address + '</span><span><a href="mailto:' + PROFILE.email + '">' + PROFILE.email + '</a></span><span>ORCID <a href="https://orcid.org/' + PROFILE.orcid + '">' + PROFILE.orcid + "</a></span>" + (PROFILE.scholar ? '<span>Google Scholar <a href="' + PROFILE.scholar + '">' + PROFILE.scholar_id + "</a></span>" : "") + "<span>Scopus " + PROFILE.scopus + "</span><span>ResearcherID " + PROFILE.researcherid + "</span></div></div>" +
@@ -68,7 +68,7 @@ document.addEventListener("DOMContentLoaded", function () {
     h += '<div class="cv-foot">' + L("Updated ", "Actualizado el ") + (es ? M.date.split("-").reverse().join("/") : M.date) + ". " +
       L("Sources: CVA of 27/01/2026; ORCID, Crossref, OpenAlex and CORDIS public records.", "Fuentes: CVA de 27/01/2026; registros públicos de ORCID, Crossref, OpenAlex y CORDIS.") + "</div>";
     document.getElementById("sheet").innerHTML = h;
-    document.title = es ? "Currículum | José Luis Oviedo" : "CV | José Luis Oviedo";
+    document.title = es ? "Currículum | José L. Oviedo" : "CV | José L. Oviedo";
   }
   render(); JLO.onChange(render);
 });

@@ -32,7 +32,7 @@
 .kw { display: inline-block; background: #eef4f0; color: #2f5d45; border-radius: 1mm; padding: .3mm 1.8mm; margin: 0 1mm 1mm 0; font-size: 8pt; }
 
 @page { size: A4; margin: 14mm 15mm 15mm;
-  @bottom-left { content: "José Luis Oviedo · CV"; font: 7.5pt Inter, sans-serif; color: #6f7873; }
+  @bottom-left { content: "José L. Oviedo · CV"; font: 7.5pt Inter, sans-serif; color: #6f7873; }
   @bottom-right { content: counter(page) " / " counter(pages); font: 7.5pt Inter, sans-serif; color: #6f7873; }
 }
 @media print {

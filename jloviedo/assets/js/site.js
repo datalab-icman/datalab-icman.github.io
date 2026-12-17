@@ -4,15 +4,15 @@
   "use strict";
   var root = document.documentElement;
 
-  /* language: stored choice, else the browser language */
+  /* language: query, then stored choice, else English */
   var qs = new URLSearchParams(location.search);
-  var lang = qs.get("lang") || localStorage.getItem("jlo-lang") || ((navigator.language || "en").slice(0, 2) === "es" ? "es" : "en");
+  var lang = qs.get("lang") || localStorage.getItem("jlo-lang") || "en";
   if (lang !== "es") lang = "en";
   if (qs.has("static")) root.classList.add("static");
   root.setAttribute("data-lang", lang);
   root.setAttribute("lang", lang);
-  /* theme: stored choice, else the system setting */
-  var theme = qs.get("theme") || localStorage.getItem("jlo-theme") || (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  /* theme: query, then stored choice, else dark */
+  var theme = qs.get("theme") || localStorage.getItem("jlo-theme") || "dark";
   root.setAttribute("data-theme", theme);
 
   window.JLO = window.JLO || {};

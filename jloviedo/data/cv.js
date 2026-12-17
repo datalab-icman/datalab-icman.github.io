@@ -1,9 +1,9 @@
-/* Curated CV data for José Luis Oviedo.
+/* Curated CV data for José L. Oviedo.
    Sources: CVA of 27/01/2026 (positions, projects, talks, mentoring, software);
    CORDIS (EU contribution and dates of REWRITE, CaLby2030 and MAIA, read 03/12/2026). */
 
 window.PROFILE = {
-  name: "José Luis Oviedo",
+  name: "José L. Oviedo",
   pubname: "José L. Oviedo",
   email: "jose.oviedo@csic.es",
   orcid: "0000-0003-2043-5020",
@@ -111,23 +111,23 @@ window.PROJECTS = [
   { id: "trengood",
     es_title: "Bienes ambientales transnacionales y modelos de comportamiento: biodiversidad y cambio climático",
     es_funder: "Ministerio de Economía y Competitividad, Plan Nacional de I+D+i 2017",
-    es_coord: "José Luis Oviedo y Alejandro Caparrós (IP)",
+    es_coord: "José L. Oviedo y Alejandro Caparrós (IP)",
     es_total: "42.350 €",
     es_local: null, acr: "TrEnGood", img: "marbled_teal", start: 2018.0, end: 2021.0, dates: "Jan 2018 to Dec 2020",
     title: "Transnational environmental goods and behavioural models: biodiversity and climate change",
     funder: "Ministerio de Economía y Competitividad, Plan Nacional de I+D+i 2017", ref: "ECO2017-84461-R",
-    coord: "José Luis Oviedo and Alejandro Caparrós (PIs)", total: "€42,350", local: null,
+    coord: "José L. Oviedo and Alejandro Caparrós (PIs)", total: "€42,350", local: null,
     role: "pi", en_role: "Co-principal investigator", es_role: "Investigador principal (con A. Caparrós)",
     place: "madrid" },
   { id: "veaba",
     es_title: "Valoración económica ambiental de la biodiversidad amenazada: comportamientos estratégicos en experimentos de elección en laboratorio y campo",
     es_funder: "Ministerio de Economía y Competitividad, Plan Nacional de I+D+i 2013",
-    es_coord: "José Luis Oviedo (IP)",
+    es_coord: "José L. Oviedo (IP)",
     es_total: "9.922 €",
     es_local: null, acr: "VEABA", img: "donana", start: 2014.0, end: 2018.0, dates: "Jan 2014 to Dec 2017",
     title: "Environmental economic valuation of threatened biodiversity: strategic behaviour in laboratory and field choice experiments",
     funder: "Ministerio de Economía y Competitividad, Plan Nacional de I+D+i 2013", ref: "ECO2013-42110-P",
-    coord: "José Luis Oviedo (PI)", total: "€9,922", local: null,
+    coord: "José L. Oviedo (PI)", total: "€9,922", local: null,
     role: "pi", en_role: "Principal investigator", es_role: "Investigador principal",
     place: "madrid" },
   { id: "cnh",
@@ -144,12 +144,12 @@ window.PROJECTS = [
   { id: "ilink",
     es_title: "La bioeconomía de los bosques mediterráneos de quercíneas en España y California",
     es_funder: "CSIC, programa bilateral I-link 2010",
-    es_coord: "José Luis Oviedo (IP)",
+    es_coord: "José L. Oviedo (IP)",
     es_total: "18.732 €",
     es_local: null, acr: "I-link Oak", img: "ca_oak_hills", start: 2011.0, end: 2013.0, dates: "Jan 2011 to Dec 2012",
     title: "The bioeconomics of Mediterranean oak woodlands in Spain and California",
     funder: "CSIC, I-link 2010 bilateral programme", ref: "I-link 2010",
-    coord: "José Luis Oviedo (PI)", total: "€18,732", local: null,
+    coord: "José L. Oviedo (PI)", total: "€18,732", local: null,
     role: "pi", en_role: "Principal investigator", es_role: "Investigador principal",
     place: "berkeley" }
 ];
