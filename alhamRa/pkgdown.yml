@@ -1,0 +1,29 @@
+pandoc: 3.1.3
+pkgdown: 2.2.1
+pkgdown_sha: ~
+articles:
+  articles/alhambra-history: alhambra-history.html
+  alhamRa: alhamRa.html
+  articles/API: API.html
+  articles/circles-kleinian: circles-kleinian.html
+  articles/colour-symmetry: colour-symmetry.html
+  articles/cut-and-project: cut-and-project.html
+  articles/escher-mathematics: escher-mathematics.html
+  articles/gallery: gallery.html
+  articles/girih: girih.html
+  articles/hyperbolic-ornament: hyperbolic-ornament.html
+  articles/interlace: interlace.html
+  articles/multigrid: multigrid.html
+  articles/nasrid-mosaics: nasrid-mosaics.html
+  articles/ornaments: ornaments.html
+  articles/penrose-tilings: penrose-tilings.html
+  articles/plane-groups: plane-groups.html
+  articles/spherical-ornament: spherical-ornament.html
+  articles/star-patterns: star-patterns.html
+  articles/substitution-monotiles: substitution-monotiles.html
+  articles/symmetric-chaos: symmetric-chaos.html
+  articles/symmetry-detection: symmetry-detection.html
+last_built: 2026-12-19T13:30Z
+urls:
+  reference: https://robustecologies.github.io/alhamRa/reference
+  article: https://robustecologies.github.io/alhamRa/articles
